@@ -11,8 +11,8 @@ Doel: Een overzichtelijke website maken die duidelijk weergeeft welk lesmateriaa
 Aangeboden content: Er is al een API waar alle nodige data in staat, ook is er een styleguide.
 
 # Ontwerpen
-Dit is mijn eerste grove schets:
+Dit is mijn eerste grove schets:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Dit is mijn breakdown schets: 
 
 
-<img src="https://user-images.githubusercontent.com/112855854/223400962-3384d90b-9304-4f01-92b5-db42eb0451a1.png"
- width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/112855854/223400962-3384d90b-9304-4f01-92b5-db42eb0451a1.png" width=40% height=40%> <img src="https://user-images.githubusercontent.com/112855854/223402820-22725371-d04b-44d2-8f4a-3736719326ee.png" width=40% height=40%>
+
