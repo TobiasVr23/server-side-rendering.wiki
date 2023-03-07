@@ -12,4 +12,4 @@ Aangeboden content: Er is al een API waar alle nodige data in staat, ook is er e
 
 # Ontwerpen
 Dit is mijn eerste grove schets:<br>
-![image](https://user-images.githubusercontent.com/112855854/223399803-2bd9ba08-dc57-4b41-9abd-29c2d154d246.png)
+<img src="https://user-images.githubusercontent.com/112855854/223399803-2bd9ba08-dc57-4b41-9abd-29c2d154d246.png" width=50% height=50%>
