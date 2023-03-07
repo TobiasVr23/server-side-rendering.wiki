@@ -1,4 +1,4 @@
-# Analyse
+# Analyseren
 ## User Story
 Voor dit project heb ik user story #5 gekozen: <br> Als docent wil ik een overzicht met alle werkvormen kunnen bekijken om te zien of ik het kan gebruiken in mijn les.
 
@@ -7,7 +7,7 @@ Voor dit project heb ik user story #5 gekozen: <br> Als docent wil ik een overzi
 Tobias Vrolijk <br>
 Datum: 6-3-2023 <br>
 Opdrachtomschrijving: Charley heeft ons gevraagd om een website te maken die lesmateriaal aanbied voor docenten en studenten om schetsen toe te passen in het onderwijs. Deze website gaat meerdere werkvormen presenteren zoals video's en quizzen. <br>
-Doel: Een overzichtelijke website maken die duidelijk weergeeft welk lesmateriaal Visual Thinking aanbied.
+Doel: Een overzichtelijke website maken die duidelijk weergeeft welk lesmateriaal Visual Thinking aanbied. <br>
 Aangeboden content: Er is al een API waar alle nodige data in staat, ook is er een styleguide.
 
 # Ontwerpen
