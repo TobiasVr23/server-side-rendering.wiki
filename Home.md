@@ -17,9 +17,14 @@ Dit is mijn eerste grove schets:  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbs
 <img src="https://user-images.githubusercontent.com/112855854/223400962-3384d90b-9304-4f01-92b5-db42eb0451a1.png" width=40% height=40%> <img src="https://user-images.githubusercontent.com/112855854/223402820-22725371-d04b-44d2-8f4a-3736719326ee.png" width=40% height=40%>
 
 # Bouwen
-Bij dit project ben ik meer bezig geweest met Express, hier een afbeelding van die code:<img src="https://user-images.githubusercontent.com/112855854/225865148-7ab5ef1a-35c2-4624-8d81-d3c85e2e1914.png" width=40% height=40%>
+Bij dit project ben ik meer bezig geweest met Express, hier een afbeelding van die code:
 <br>
-Ook heb ik een grid gebruikt voor de content in de API: <img src= "https://user-images.githubusercontent.com/112855854/225865768-f38b8fdd-c3b8-4032-b102-c6bf84649c15.png" width=40% height=40%>
+<img src="https://user-images.githubusercontent.com/112855854/225865148-7ab5ef1a-35c2-4624-8d81-d3c85e2e1914.png" width=40% height=40%>
+<br>
+
+Ook heb ik een grid gebruikt voor de content in de API: 
+<br>
+<img src= "https://user-images.githubusercontent.com/112855854/225865768-f38b8fdd-c3b8-4032-b102-c6bf84649c15.png" width=40% height=40%>
 
 
 # Integreren
