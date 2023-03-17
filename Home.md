@@ -27,7 +27,7 @@ Ook heb ik een grid gebruikt voor de content in de API:
 <img src= "https://user-images.githubusercontent.com/112855854/225865768-f38b8fdd-c3b8-4032-b102-c6bf84649c15.png" width=40% height=40%>
 
 # Integreren
-Ik heb in Cyclic de website gepubliceerd.
+Ik heb mijn repository gekoppeld met cyclic.
 
 # Testen
 Ik heb een lighthouse test gedaan en een 100 score op accesibility: 
