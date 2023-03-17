@@ -31,4 +31,5 @@ Ik heb in Cyclic de website gepubliceerd.
 
 # Testen
 Ik heb een lighthouse test gedaan en een 100 score op accesibility: 
+<br>
 <img src= "https://user-images.githubusercontent.com/112855854/225868471-4eb77d70-dbc8-4339-b5d8-292ca68a19e1.png" width=40% height=40%>
