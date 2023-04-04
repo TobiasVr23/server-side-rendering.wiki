@@ -13,4 +13,5 @@ Charley heeft ons gevraagd om een website te maken die lesmateriaal aanbied voor
 Alle communicatie gaat via teams of op locatie.
 ### Doelstelling 
 Een overzichtelijke website maken die duidelijk weergeeft welk lesmateriaal Visual Thinking aanbiedt. <br>
-Aangeboden content: Er is al een API waar alle nodige data in staat, ook is er een styleguide.
+## Content 
+Er is een API waar alle benodigde data in staat. Ook is er een styleguide waar ik 
